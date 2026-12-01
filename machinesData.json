@@ -1325,6 +1325,10 @@
         ],
         "PRODUTIVIDADE": [
           {
+            "texto": "Apontamento de Paradas",
+            "href": "https://apps.powerapps.com/play/e/default-fee2180b-69b6-4afe-9f14-ccd70bd4c737/a/2eb59dd2-c5a3-4485-bbe6-dea7c0364a76?tenantId=fee2180b-69b6-4afe-9f14-ccd70bd4c737&hint=f7edbf16-65aa-4b68-86a7-14786c2baa5c&source=sharebutton&sourcetime=1791232670913&maquina=L06"
+          },
+          {
             "texto": "Troca de fase",
             "href": "https://brsza022/PIVision/#/Displays/11885/Troca-de-Fase-L06"
           },
